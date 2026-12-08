@@ -1,0 +1,10 @@
+inteiro saldo, divida, novoSaldo
+
+saldo <- 10
+divida <- 3
+novoSaldo <- saldo - divida
+saldo <- novoSaldo
+divida <- 0
+
+se (saldo < 0):
+    escrever("Está em dívida")

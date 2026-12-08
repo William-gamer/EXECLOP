@@ -1,0 +1,13 @@
+real numero
+real resultado
+
+ler (numero)
+
+se numero > 0.0:
+    resultado <- numero * 2 
+    escrever("O numero é positivo. Dobro:", resultado)
+senao se numero <0.0:
+    resultado <- numero * 3
+    escrever("O numero é negativo. Triplo:" resultado)
+senao:
+    escrever("O numero é zero (neutro)."

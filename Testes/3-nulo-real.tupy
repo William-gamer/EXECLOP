@@ -1,0 +1,7 @@
+# Teste logico
+real num1 <- 1*5 #Nulo, real, (1*2,5) não realiza as operações
+inteiro num2 <- 2+2
+
+inteiro res <- num1 + num2
+
+escrever(res)

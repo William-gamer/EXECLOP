@@ -1,0 +1,8 @@
+inteiro a, b, c
+
+a <- 20
+b <- 20
+c <- 50
+
+se (a + b < c):
+    escrever("soma é menor que c")

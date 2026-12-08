@@ -1,0 +1,10 @@
+cadeia vazia <- "" #Isso vai resultar em zero/Falso/Vazio
+
+
+cadeia somarOuJuntar <- "Vai somar ou juntar? " + "2" + "3"
+
+
+cadeia diferente <- ("Isso " "e " "aquilo")
+
+
+cadeia oQueEhIsso <- "Isso ou \"aquilo\"?"
